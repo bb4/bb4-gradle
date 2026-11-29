@@ -110,7 +110,7 @@ dependencies {
     // CycloneDX so Bb4PublishPlugin can apply org.cyclonedx.bom on consumers.
     implementation("org.cyclonedx.bom:org.cyclonedx.bom.gradle.plugin:3.5.1")
     // Spotless so Bb4QualityPlugin can apply com.diffplug.spotless on consumers.
-    implementation("com.diffplug.spotless:com.diffplug.spotless.gradle.plugin:8.11.0")
+    implementation("com.diffplug.spotless:com.diffplug.spotless.gradle.plugin:8.12.0")
     testImplementation(gradleTestKit())
     testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
     testImplementation("org.spockframework:spock-core:2.5-groovy-4.0")
